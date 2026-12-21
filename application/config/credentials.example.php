@@ -27,7 +27,7 @@ define('ENCRYPTION_KEY', 'generate-a-long-random-string');
 // Facebook lead ads (Customer > External Leads). The redirect URI must be listed in the Facebook app settings.
 define('FB_APP_ID', 'your-facebook-app-id');
 define('FB_APP_SECRET', 'your-facebook-app-secret');
-define('FB_REDIRECT_URI', 'https://yourdomain.com/customer-connect-facebook');
+define('FB_REDIRECT_URI', 'https://crm.360applications.com/customer-connect-facebook');
 
 // Keep false on the live server: seed / fresh / rollback can delete data.
 define('ALLOW_DESTRUCTIVE_DB_COMMANDS', false);

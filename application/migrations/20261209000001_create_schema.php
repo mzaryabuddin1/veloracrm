@@ -380,6 +380,8 @@ class Migration_Create_schema extends CI_Migration
         foreach ($this->tables as $name => $columns) {
             $this->db->query("CREATE TABLE IF NOT EXISTS `{$name}` ({$columns}) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
         }
+        // Raw CREATE statements bypass DB Forge's table list invalidation.
+        unset($this->db->data_cache['table_names']);
     }
 
     public function down()

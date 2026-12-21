@@ -1,5 +1,27 @@
 # Deploying Velora CRM
 
+## crm.360applications.com
+
+Point the domain's document root at the checkout containing `index.php` and `.htaccess`.
+Use PHP 8.1–8.3 for both the website and terminal. Run as the site owner.
+
+```bash
+git pull --ff-only origin main
+bash application/setup-crm.sh
+```
+
+The setup command prompts privately for the database password on first use.
+It creates a private credentials file, generates an encryption key and checks the migration version and landing page.
+PHP must be able to read the file as the site owner. Existing credentials are preserved.
+If an old file exists, check its database settings, encryption key and destructive command flag before running setup.
+Use the example file as a reference for optional integrations. Mail starts disabled on a new install.
+
+The application defaults to production and uses http://crm.360applications.com/ for CLI and HTTP links.
+HTTPS requests use https://crm.360applications.com/. Use HTTPS for sign-in.
+For local development set `CI_ENV=development` in the local web server environment.
+For future schema updates, review pending migrations and back up the database before step 5.
+See case B below for first administrator creation.
+
 Two cases: **A. upgrading the existing Asan CRM server** (keeps all clients, leads and files), or **B. a fresh server** (empty database). Read the whole list once before starting.
 
 ## 0. Before you touch the server
@@ -7,7 +29,7 @@ Two cases: **A. upgrading the existing Asan CRM server** (keeps all clients, lea
 1. **Cancel the Stripe subscriptions.** The app no longer talks to Stripe, so any subscription still active in the Stripe dashboard will keep charging clients. Cancel them (or let them run out) and record those clients' plans in Admin > Customers > Plan after the upgrade.
 2. **Revoke the old Stripe API keys** in Stripe (Developers > API keys). They were in the old source code.
 3. **Rotate the Twilio auth token and the SendGrid API key** for the same reason, and put the new values in `credentials.php` (step 4).
-4. Pick the domain (the code assumes `veloracrm.com`). For email to send from it, **verify the domain in SendGrid** (Settings > Sender Authentication).
+4. Verify the sender domain in SendGrid (Settings > Sender Authentication).
 
 ## 1. Requirements
 
@@ -56,11 +78,7 @@ Edit `application/config/credentials.php`:
 
 Also check `ADMIN_NOTIFY_EMAIL` and `SUPPORT_EMAIL` in `application/config/constants.php`.
 
-Run in production mode, so PHP errors are hidden from visitors. Add to the site's Apache config, or to the top of `.htaccess` **on the server only**:
-
-```apache
-SetEnv CI_ENV production
-```
+Production mode is the default. Remove any server override setting `CI_ENV` to development.
 
 Writable folders:
 
