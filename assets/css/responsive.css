@@ -1,0 +1,374 @@
+
+@media only screen and (max-width:1600px){
+    .taskbox {
+        min-height: 387px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+@media only screen and (max-width:1480px){
+    .taskboxhead {
+        gap: 10px;
+    }
+    .taskcatag p {
+        font-size: 13px;
+    }
+    .taskheading h6 {
+        font-size: 16px;
+    }
+    .taskbox {
+        min-height: 386px;
+    }
+    .taskdonebox {
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (max-width:1366px){
+    .taskcatag p {
+        font-size: 11px;
+    }
+    .taskbox {
+        min-height: 472px;
+        overflow: hidden;
+    }
+    .taskcatag {
+        flex-wrap: wrap;
+    }
+    .dashmainwrap .container-fluid {
+        padding: 0px 30px;
+    }
+    
+}
+
+@media only screen and (max-width:1280px){
+    .taskbox {
+        min-height: 437px;
+    }
+    .taskboxhead i {
+        right: -13px;
+    }
+    .taskbox h2 {
+        font-size: 18px;
+    }
+    .taskboxhead {
+        gap: 5px;
+    }
+    .taskcatag {
+        margin-top: 0px;
+    }
+    .taskboxhead img {
+        max-width: 50px;
+    }
+    .donutchart #myChart{
+        width: 438px; 
+    }
+    .taskdonebox p {
+        font-size: 13px;
+    }
+}
+@media only screen and (max-width:1199px){
+   
+    .taskbox {
+        min-height: 200px;
+        margin-bottom: 20px;
+        padding: 30px;
+    }
+    .taskboxhead i {
+        right: 0;
+    }
+    .recentsec {
+        padding: 30px 20px 15px 20px;
+    }
+    .messageheading p {
+        font-size: 13px;
+    }
+    .taskboxhead {
+        gap: 15px;
+    }
+    .header{
+        padding: 0px;
+    }
+    .hk-wrapper[data-layout="vertical"][data-layout-style="default"] .dashmainwrap {
+        margin-left: 0;
+    }
+    .hk-wrapper[data-layout="vertical"][data-layout-style="collapsed"] .dashmainwrap {
+        margin-left: 0px;
+    }
+    .hk-wrapper[data-layout="vertical"][data-layout-style="collapsed"] .hk-menu .navbtn{
+        display: block;
+    }
+  
+}
+@media only screen and (max-width:1024px){
+    
+    .leadbox {
+        min-height: 159px;
+    }
+    .sidebar {
+        height: 100%;
+    }
+    .userimg {
+        width: 140px;
+    }
+    .userimg span:before {
+        bottom: -100%;
+        right: 0px;
+        width: 20px;
+        height: 20px;
+    }
+    .barbox {
+        flex-wrap: wrap;
+    }
+    .recentsec {
+        max-width: 100%;
+    }
+}
+@media only screen and (max-width:991px){
+    .mainsearch > input, .mainsearch > button{
+        display: none;
+    }
+    .mainsearch {
+        width: unset;
+    }
+    .search-toggle, .search-cancel , .search-block {
+        display: block;
+      }
+    .mainsearch {
+        text-align: end;
+    }
+    .headericons {
+        gap: 20px;
+    }
+    .donut-map {
+        margin-top: 15px;
+    }
+    .eventright {
+        margin-top: 15px;
+    }
+    .recenthead a {
+        font-size: 13px;
+        padding: 9px;
+        width: 130px;
+    }
+    .recenthead h4 {
+        font-size: 16px;
+    }
+    .messageheading h3 {
+        font-size: 17px;
+    }
+    .donutchart #myChart {
+        height: 250px !important;
+    }
+    .admininfo {
+        gap: 20px;
+    }
+    .messageheading small {
+        font-size: 12px;
+    }
+    .login_formwrap {
+        margin-bottom: 5% !important;
+        margin: 30px;
+    }
+    .formhead p {
+        font-size: 13px;
+    }
+}
+@media only screen and (max-width:830px){
+    .taskboxhead i {
+        display: none;
+    }
+}
+@media only screen and (max-width:786px){
+    .leadsec {
+        padding: 0px 0px 20px;
+    }
+    .leadbox small {
+        letter-spacing: 0;
+    }
+    .leadbox {
+        min-height: 177px;
+    }
+    .leadcnt h6 {
+        font-size: 17px;
+    }
+    .usertablewrap #myTable_length {
+        bottom: -20px;
+        right: -10px;
+    }
+    .filter-button {
+        font-size: 13px;
+    }
+    .userheadings h3 {
+        font-size: 20px;
+    }
+    .userheadings p {
+        font-size: 14px;
+    }
+    .usertablehead a {
+        font-size: 15px;
+        padding: 8px;
+        width: 130px;
+    }
+    .theadpara h3 {
+        font-size: 20px;
+    }
+    .donuthead h3 {
+        font-size: 18px;
+    }
+    .mapcontent a {
+        width: 150px;
+        font-size: 13px;
+        padding: 7px;
+    }
+    .taskbox {
+        min-height: 400px;
+        padding: 20px;
+    }
+}
+@media only screen and (max-width:767px){
+    .taskbox {
+        min-height: 300px;
+        padding: 30px;
+    }
+    .usertablewrap #myTable_length {
+        bottom: -30px;
+        right: 120px;
+    }
+    .taskboxhead i {
+        display: block;
+    }
+    .usertable {
+        padding: 30px 30px 50px 30px;
+    }
+}
+@media only screen and (max-width:575px){
+    .login_formwrap {
+        max-width: 360px;
+    }
+    .formhead h1 {
+        font-size: 20px;
+    }
+    .glogin, .flogin {
+        width: 140px;
+        padding: 7px 0px;
+        font-size: 15px;
+    }
+    .loginright img {
+        height: 70vh;
+    }
+    .owlinner h4 {
+        font-size: 20px;
+    }
+    .owlinner p {
+        font-size: 14px;
+    }
+    .usertable .dt-buttons {
+        gap: 10px;
+    }
+    .usertable .btn-secondary {
+        border-radius: 6px !important;
+    }
+    .header {
+        flex-wrap: wrap;
+        max-width: 100%;
+        gap: 20px;
+    }
+    .fc-header-toolbar .fc-toolbar-chunk:last-child {
+        text-align: end;
+    }
+    .fc-direction-ltr .fc-toolbar > * > :not(:first-child){
+        margin: 0;
+        margin-top: 5px;
+    }
+    .messagebox {
+        flex-wrap: wrap;
+    }
+    .messagebox a {
+        margin: 0 0 0 auto;
+    }
+    .admininfo {
+        max-width: 320px;
+    }
+    .headericons a {
+        display: none;
+    }
+}
+@media only screen and (max-width:480px){
+    .login_formwrap {
+        max-width: 300px;
+        margin: 0 auto;
+        margin-top: 5%;
+    }
+    .loginright img {
+        height: 60vh;
+    }
+    .owlinner h4 {
+        font-size: 16px;
+    }
+    .owlinner p {
+        font-size: 12px;
+    }
+    .admincontent h4 {
+        font-size: 15px;
+    }
+    .admininfo {
+        gap: 10px;
+    }
+    .admincontent p {
+        display: none;
+    }
+    .header {
+        flex-wrap: nowrap;
+    }
+    .progressec {
+        padding: 0;
+        background: transparent;
+    }
+}
+@media only screen and (max-width:425px){
+    .admincontent h4 {
+        font-size: 13px;
+    }
+    .clicklead {
+        padding: 15px 10px !important;
+    }
+    .clickleadbtm {
+        width: 90px;
+        margin: 0 auto;
+    }
+    .usertablehead {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+@media only screen and (max-width:375px){
+    .owlinner p {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    .login_formwrap {
+        max-width: 260px;
+    }
+    .fc .fc-col-header-cell-cushion {
+        font-size: 12px;
+    }
+    .calenderwrap{
+        padding: 10px;
+    }
+    .tasksec {
+        padding: 15px;
+    }
+    .taskbox {
+        padding: 20px;
+    }
+    #columnChart{
+        margin: 0;
+    }
+
+   
+}
+@media only screen and (max-width:320px){
+
+}

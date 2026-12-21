@@ -1,0 +1,19 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine on
+
+# Never serve source, config, migrations, repository data or project docs over the web.
+# (Twilio voice scripts at the root, call.php / newcall.php / xml_response_*.php, stay reachable.)
+RewriteRule ^(application|system)(/|$) - [F,L,NC]
+RewriteRule (^|/)\.(git|env|htaccess|gitignore) - [F,L,NC]
+RewriteRule \.(md|rst|sql|log|lock|sh|py|bak)$ - [F,L,NC]
+RewriteRule ^(composer\.(json|lock)|license\.txt|contributing\.md|readme\.rst)$ - [F,L,NC]
+RewriteRule ^assets/img/(brand|velora)/.*\.(py|sh)$ - [F,L,NC]
+
+# CodeIgniter front controller
+RewriteCond $1 !^(index\.php|resources|robots\.txt)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+</IfModule>

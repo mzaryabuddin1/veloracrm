@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Make an Outbound Call</title>
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Twilio Client SDK -->
+    <script src="https://sdk.twilio.com/js/client/v1.13/twilio.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js"></script>
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <h1>Make an Outbound Call</h1>
+    <input type="text" id="phone-number" placeholder="Enter phone number" />
+    <button id="make-call-btn">Make Call</button>
+
+    <!-- Call popup window -->
+    <div id="call-popup" class="modal fade" role="dialog">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title">Call in Progress</h4>
+          </div>
+          <div class="modal-body">
+            <div id="call-status">Connecting...</div>
+            <button id="mute-btn" class="btn btn-primary">Mute</button>
+            <button
+              id="unmute-btn"
+              class="btn btn-primary"
+              style="display: none"
+            >
+              Unmute
+            </button>
+            <button
+              id="accept-btn"
+              class="btn btn-success"
+              style="display: none"
+            >
+              Accept
+            </button>
+            <button
+              id="reject-btn"
+              class="btn btn-danger"
+              style="display: none"
+            >
+              Reject
+            </button>
+            <button id="hangup-btn" class="btn btn-danger">Hang Up</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      $(document).ready(function () {
+        // Route AJAX call to get Twilio capability token
+        $.ajax({
+          url: "https://jet-dogfish-6047.twil.io/capability-token-1", // Replace with the server-side URL to generate token
+          success: function (data) {
+            // Initialize Twilio client with capability token
+            Twilio.Device.setup(data.token);
+
+            // Handle Twilio client errors
+            Twilio.Device.error(function (error) {
+              console.log("Twilio.Device Error: " + error.message);
+            });
+            Twilio.Device.offline(function (device) {
+              console.log("Twilio.Device Offline: " + device);
+            });
+            Twilio.Device.ready(function (device) {
+              console.log("Twilio.Device Ready: " + device);
+            });
+            Twilio.Device.connect(function (connection) {
+              console.log("Twilio.Device Connect: " + connection);
+              getAudioDevices();
+
+              showCallPopup();
+            });
+            Twilio.Device.disconnect(function (connection) {
+              console.log("Twilio.Device Disconnect: " + connection);
+              hideCallPopup();
+            });
+            Twilio.Device.cancel(function (connection) {
+              console.log("Twilio.Device Cancel: " + connection);
+            });
+            Twilio.Device.incoming(function (connection) {
+              console.log("Twilio.Device Incoming: " + connection);
+              showIncomingCallPopup(connection);
+            });
+
+            // Make an outbound call when "Make Call" button is clicked
+            $("#make-call-btn").click(function () {
+              var phoneNumber = $("#phone-number").val();
+              if (phoneNumber.length > 0) {
+                var params = {
+                  To: phoneNumber,
+                };
+                Twilio.Device.connect(params);
+              }
+            });
+
+            // Handle call control events
+            $("#mute-btn").click(function () {
+              Twilio.Device.activeConnection().mute(true);
+              $("#mute-btn").hide();
+              $("#unmute-btn").show();
+            });
+            $("#unmute-btn").click(function () {
+              Twilio.Device.activeConnection().mute(false);
+              $("#unmute-btn").hide();
+              $("#mute-btn").show();
+            });
+            $("#accept-btn").click(function () {
+              Twilio.Device.activeConnection().accept();
+              $("#accept-btn").hide();
+              $("#reject-btn").hide();
+            });
+            $("#reject-btn").click(function () {
+              Twilio.Device.activeConnection().reject();
+              $("#accept-btn").hide();
+              $("#reject-btn").hide();
+            });
+            $("#hangup-btn").click(function () {
+              Twilio.Device.disconnectAll();
+            });
+          },
+          error: function (jqXHR, textStatus, errorThrown) {
+            console.log(
+              "Error getting Twilio capability token: " + errorThrown
+            );
+          },
+        });
+
+        // Display call popup window
+        function showCallPopup() {
+          $("#call-popup").modal({
+            backdrop: "static",
+            keyboard: false,
+            show: true,
+          });
+          $("#mute-btn").show();
+          $("#unmute-btn").hide();
+          $("#accept-btn").hide();
+          $("#reject-btn").hide();
+        }
+
+        // Display incoming call popup window
+        function showIncomingCallPopup(connection) {
+          $("#call-popup").modal({
+            backdrop: "static",
+            keyboard: false,
+            show: true,
+          });
+          $("#call-status").text(
+            "Incoming Call from " + connection.parameters.From
+          );
+          $("#mute-btn").hide();
+          $("#unmute-btn").hide();
+          $("#accept-btn").show();
+          $("#reject-btn").show();
+        }
+
+        // Hide call popup window
+        function hideCallPopup() {
+          $("#call-popup").modal("hide");
+        }
+
+        // Get a list of available audio devices
+        function getAudioDevices() {
+          Twilio.Device.audio.availableOutputDevices.forEach(function (
+            device,
+            index
+          ) {
+            console.log("Output Device #" + index + ": " + device.label);
+          });
+          Twilio.Device.audio.availableInputDevices.forEach(function (
+            device,
+            index
+          ) {
+            console.log("Input Device #" + index + ": " + device.label);
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

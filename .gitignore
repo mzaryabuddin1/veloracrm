@@ -1,0 +1,54 @@
+# --- Secrets: each server has its own copy (template: application/config/credentials.example.php)
+application/config/credentials.php
+
+# --- User data and runtime files: never in the repository
+/uploads/*
+!/uploads/index.html
+!/uploads/SampleLeads.xlsx
+!/uploads/profile_picture/
+/uploads/profile_picture/*
+!/uploads/profile_picture/index.html
+!/uploads/project/
+/uploads/project/*
+!/uploads/project/index.html
+!/uploads/property/
+/uploads/property/*
+!/uploads/property/index.html
+
+# Twilio voice handlers generated per purchased number (contain clients' numbers)
+/xml_response_*.php
+
+# Logs and caches
+/application/logs/*
+!/application/logs/index.html
+/application/cache/*
+!/application/cache/index.html
+/application/cache/.htaccess
+/error_log
+/*.txt
+!/license.txt
+/subscriptions.txt
+
+# Hosting artefacts
+/.ftpquota
+/cgi-bin/
+/.well-known/
+
+# Local / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+/fbtesting.html
+
+# Unused high-resolution design exports (kept on disk, not in the repo)
+/assets/image1.png
+/assets/newhighres.png
+/assets/newhighres1.png
+
+# Unrelated image-merge tool with public, unauthenticated file uploads: never deploy
+/assets/images/
+
+# PHP error logs in any folder
+error_log

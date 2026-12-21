@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="574" height="550" viewBox="0 0 574 550">
+  <defs>
+    <linearGradient id="vg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2453D6"/>
+      <stop offset="1" stop-color="#12A6BF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(167 10) scale(0.9375)">
+    <rect x="8" y="8" width="240" height="240" rx="60" fill="url(#vg)"/>
+    <path d="M62 86 L118 182" stroke="#fff" stroke-opacity="0.6" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <path d="M118 182 L182 74" stroke="#fff" stroke-width="30" stroke-linecap="round" fill="none"/>
+    <circle cx="192" cy="58" r="21" fill="#FF7A45"/>
+  </g>
+  <text x="287" y="410" text-anchor="middle" font-family="'Segoe UI', 'Poppins', Arial, sans-serif" font-weight="700" font-size="128" letter-spacing="-3" fill="#0F1E3D">Velora</text>
+  <text x="298" y="492" text-anchor="middle" font-family="'Segoe UI', 'Poppins', Arial, sans-serif" font-weight="600" font-size="44" letter-spacing="20" fill="#2453D6">CRM</text>
+</svg>

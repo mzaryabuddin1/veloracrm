@@ -1,0 +1,625 @@
+
+@media only screen and (max-width:1600px){
+    .taskbox {
+        min-height: 368px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+}
+@media only screen and (max-width:1480px){
+    .taskboxhead {
+        gap: 10px;
+    }
+    .taskcatag p {
+        font-size: 13px;
+    }
+    .taskheading h6 {
+        font-size: 16px;
+    }
+    .taskdonebox {
+        flex-wrap: wrap;
+    }
+    .messageheading p {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width:1366px){
+    .taskcatag p {
+        font-size: 11px;
+    }
+    .taskbox {
+        min-height: 393px;
+    }
+    .taskcatag {
+        flex-wrap: wrap;
+    }
+    .lprofilestatus {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .infobox strong {
+        max-width: 140px;
+        font-size: 15px;
+    }
+    .infobox input {
+        border: 0; 
+        width: 112px;
+        font-size: 14px;
+    }
+    .infobox .form-select {
+        width: 130px;
+        font-size: 14px;
+    }
+    .infobox {
+        font-size: 14px;
+    }
+
+    .connectioncnt h5 {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (max-width:1280px){
+    .taskbox {
+        min-height: 410px;
+    }
+    .taskboxhead i {
+        right: -10px;
+    }
+    .taskbox h2 {
+        font-size: 17px;
+    }
+    .taskboxhead {
+        gap: 5px;
+    }
+    .taskcatag {
+        margin-top: 0px;
+    }
+    .taskboxhead img {
+        max-width: 50px;
+    }
+    .donutchart #myChart{
+        width: 438px; 
+    }
+    .taskdonebox p {
+        font-size: 13px;
+    }
+    .leadheader h2 {
+        font-size: 30px;
+    }
+    .leadhright a {
+        font-size: 14px;
+        padding: 5px;
+        text-align: center;
+        width: 130px;
+    }
+    .leadboxcontact a {
+        font-size: 14px;
+    }
+    .trackleadwrap h3 {
+        font-size: 25px;
+    }
+    .trackleadbody h4 {
+        font-size: 20px;
+    }
+}
+@media only screen and (max-width:1199px){
+    .sidebar {
+        left: -240px;
+    }
+    .sidebar.active {
+        left: 0px;
+    }
+    .sidebar.active ~ .mainwrap {
+        width: calc(100% - 240px);
+        left: 240px;
+    }
+    .mainwrap{
+        width:100%;
+        left: 0px;
+    }
+    .taskbox {
+        min-height: 200px;
+        margin-bottom: 20px;
+        padding: 30px;
+    }
+    .taskboxhead i {
+        right: 0;
+    }
+    .recentsec {
+        padding: 30px 20px 15px 20px;
+    }
+    .messageheading p {
+        font-size: 13px;
+    }
+    .taskboxhead {
+        gap: 15px;
+    }
+    .hk-wrapper[data-layout="vertical"][data-layout-style="default"] .dashmainwrap {
+        margin-left: 0;
+    }
+    .hk-wrapper[data-layout="vertical"][data-layout-style="collapsed"] .dashmainwrap {
+        margin-left: 0px;
+    }
+      .smsmain {
+        padding: 0px 10px;
+    }
+
+}
+@media only screen and (max-width:1024px){
+    .sidebar {
+        height: 100%;
+    }
+    .userimg {
+        width: 140px;
+    }
+    .userimg span:before {
+        bottom: -100%;
+        right: 0px;
+        width: 20px;
+        height: 20px;
+    }
+    .barbox {
+        flex-wrap: wrap;
+    }
+    .recentsec {
+        max-width: 100%;
+    }
+}
+@media only screen and (max-width:991px){
+    .donut-map {
+        margin-top: 15px;
+    }
+    .eventright {
+        margin-top: 15px;
+    }
+    .recenthead a {
+        font-size: 13px;
+        padding: 9px;
+        width: 130px;
+    }
+    .messageheading h3 {
+        font-size: 17px;
+    }
+    .donutchart #myChart {
+        height: 250px !important;
+    }
+    .header {
+        flex-wrap: wrap;
+    }
+    .messageheading small {
+        font-size: 12px;
+    }
+    .login_formwrap {
+        margin-bottom: 5% !important;
+    }
+    .formhead p {
+        font-size: 13px;
+    }
+    .mainsearch {
+        width: auto;
+    }
+    .headericons {
+        gap: 19px;
+    }
+    .connectionwrap {
+        margin: 30px 0px;
+    }
+    .infobox strong {
+        max-width: 250px;
+    }
+    .profilenumberbox {
+        margin-top: 20px;
+    }
+    .leadwrap {
+        padding-top: 70px;
+        margin: 0px 20px;
+    }
+    .leadtabswrap .nav.nav-pills > .nav-item > .nav-link {
+        font-size: 14px;
+    }
+}
+@media only screen and (max-width:768px){
+
+    .leadsec {
+        padding: 0px 0px 20px;
+    }
+    .leadbox small {
+        letter-spacing: 0;
+    }
+    .leadbox {
+        min-height: 177px;
+    }
+    .leadcnt h6 {
+        font-size: 17px;
+    }
+    .usertablewrap #myTable_length {
+        bottom: -20px;
+        right: -10px;
+    }
+    .filter-button {
+        font-size: 14px;
+    }
+    .userheadings h3 {
+        font-size: 20px;
+    }
+    .userheadings p {
+        font-size: 14px;
+    }
+    .usertablehead a {
+        font-size: 15px;
+        padding: 8px;
+        width: 130px;
+    }
+    .theadpara h3 {
+        font-size: 20px;
+    }
+    .donuthead h3 {
+        font-size: 18px;
+    }
+    .mapcontent a {
+        width: 150px;
+        font-size: 13px;
+        padding: 7px;
+    }
+    .taskbox {
+        min-height: 300px;
+        padding: 20px;
+    }
+    .tableusercnt h6 {
+        font-size: 15px;
+    }
+    .mainsearch {
+        width: auto;
+        margin: 0px 10px;
+    }
+    .mainsearch .desksearch{
+        display: none;
+      }
+    .search-toggle{
+        display: block;
+    }
+.search-block{
+        display: block;
+    }
+    .mainsearch input:first-child {
+        display: none;
+    }
+    .mainwrap {
+        padding: 105px 0 0px;
+    }
+    .smsheading {
+        font-size: 25px;
+    }
+    .smsbody form {
+        max-width: 100%;
+    }
+    .connectionwrap h3 {
+        font-size: 22px;
+    }
+    .relatedbox p {
+        font-size: 15px;
+    }
+    .infobox strong {
+        max-width: 160px;
+    }
+    .profilecontent h3 {
+        font-size: 20px;
+    }
+}
+@media only screen and (max-width:767px){
+    .taskbox {
+        min-height: 300px;
+        padding: 30px;
+    }
+    .chartbox2 {
+        justify-content: flex-start;
+    }
+    .usertablewrap #myTable_length {
+        bottom: -30px;
+        right: 120px;
+    }
+    .taskboxhead i {
+        display: block;
+    }
+    .usertable {
+        padding: 30px 30px 50px 30px;
+    }
+    .usertablewrap #myTable_length {
+        right: 240px;
+    }
+    .tableusercnt p {
+        font-size: 11px;
+    }
+    .recenthead h4 {
+        font-size: 22px;
+    }    
+    .tableusercnt h6 {
+        font-size: 13px;
+    }
+    .smsicons {
+        gap: 13px;
+    }
+    .smsprofile {
+        gap: 8px;
+    }
+    .smstopbar{
+        flex-wrap: wrap;
+    }
+}
+@media only screen and (max-width:600px){
+    .smstopbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        flex-direction: column-reverse;
+        padding: 0;
+    }   
+}
+@media only screen and (max-width:575px){
+    .login_formwrap {
+        max-width: 360px;
+    }
+    .formhead h1 {
+        font-size: 20px;
+    }
+    .glogin, .flogin {
+        width: 140px;
+        padding: 7px 0px;
+        font-size: 15px;
+    }
+    .loginright img {
+        height: 70vh;
+    }
+    .owlinner h4 {
+        font-size: 20px;
+    }
+    .owlinner p {
+        font-size: 14px;
+    }
+    .hk-wrapper .hk-navbar {
+        padding: 20px 0px;
+    }.headericons {
+        gap: 12px;
+    }
+    .usertablewrap #myTable_length {
+        right: 140px;
+    }
+    .smsicons a {
+        font-size: 15px;
+    }
+    .smsicons i {
+        margin-right: 0px;
+    }
+    .smsbody form {
+        padding-left: 0;
+    }
+    .leadheader h2 {
+        font-size: 26px;
+    }
+    .leadhright {
+        gap: 10px;
+    }
+    .commitbox strong {
+        font-size: 14px;
+    }
+    .leadnumbox img {
+        max-width: 40px;
+    }
+    .numberinner {
+        margin-bottom: 10px;
+    }
+    .lprofilestatus {
+        margin-top: 10px;
+    }
+    .relatedhead h3 {
+        font-size: 20px;
+    }
+    .addnewconnect a, .addnewtask a {
+        font-size: 15px;
+    }
+    .connectioncnt h5 {
+        font-size: 16px;
+    }
+    .trackleadwrap h3 {
+        font-size: 22px;
+    }
+    .trackleadwrap h3 {
+        font-size: 22px;
+    }
+        
+}
+@media only screen and (max-width:480px){
+    .login_formwrap {
+        max-width: 300px;
+        margin: 0 auto;
+        margin-top: 5%;
+    }
+    .loginright img {
+        height: 60vh;
+    }
+    .owlinner h4 {
+        font-size: 16px;
+    }
+    .owlinner p {
+        font-size: 12px;
+    }
+    .headericons {
+        display: none;
+    }
+    .usertablewrap #myTable_length {
+        right: 90px;
+    }
+    .smsheading {
+        font-size: 20px;
+    }
+    .profilecontent h3 {
+        font-size: 18px;
+    }
+    .numberinner {
+        flex-wrap: wrap;
+    }
+    .balancereset {
+        gap: 30px;
+    }
+    .numberinner {
+        padding-top: 10px;
+    }
+}
+@media only screen and (max-width:425px){
+    .recenthead h4 {
+        font-size: 19px;
+    }
+    .taskbox h2 {
+        font-size: 16px;
+    }
+    .chartt h3 {
+        font-size: 20px;
+    }
+    .clicklead {
+        padding: 15px;
+    }
+    .clickleadbtm {
+        width: 110px;
+        font-size: 13px;
+    }
+    .admincontent h4 {
+        font-size: 15px;
+    }
+    .clickleadheading h5 {
+        font-size: 20px;
+    }
+    .smsdropbox img {
+        margin-right: 0;
+        max-width: 35px;
+    }
+}
+@media only screen and (max-width:375px){
+    .owlinner p {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    .login_formwrap {
+        max-width: 260px;
+    }
+    .mapcontent p {
+        font-size: 12px;
+    }
+    .recenthead h4 {
+        font-size: 16px;
+    }
+    .messageinner {
+        gap: 10px;
+    }
+    .messageheading h3 {
+        font-size: 16px;
+    }
+    .usertablewrap #myTable_length {
+        right: 36px;
+    }
+    #myTable_filter input {
+        max-width: 84%;
+    }
+    .taskheading p {
+        font-size: 12px;
+    }
+    .mapcontent a {
+        width: 185px;
+    }
+    .userimg span:before {
+        bottom: -60%;
+        width: 15px;
+        height: 16px;
+        border: 2px solid #fff;
+    }
+    .smsicons {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    .radiosmsbtn {
+        margin: 20px 0px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .calenderwrap .fc-col-header-cell-cushion {
+        font-size: 12px;
+    }
+    .calenderwrap .fc-toolbar {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .usertablehead {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        margin-top: 60px;
+        padding: 0px 10px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .leadheader {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .leadprofilebox {
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .lprofilestatus {
+        align-items: center;
+        justify-content: center;
+    }
+    .numberinner {
+        padding-top: 10px;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .numberinner i {
+        margin-bottom: 0px;
+    }
+    .balancereset {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .leadtabswrap ul {
+        flex-direction: column;
+    }
+    .infobox strong {
+        max-width: 110px;
+        font-size: 14px;
+    }
+    .infobox p i {
+        margin-right: 0;
+    }
+   .leadwrap{
+    margin: 0;
+   }
+}
+@media only screen and (max-width:320px){
+    .infobox strong {
+        max-width: 80px;
+    }
+    .search-block.is-active {
+        height: 90px;
+    }
+    .chartt {
+        overflow-x: scroll;
+    }
+    .taskboxhead i {
+        right: -20px;
+    }
+    .admincontent p {
+        font-size: 11px;
+    }
+    .admincontent h4 {
+        font-size: 14px;
+    }
+}
