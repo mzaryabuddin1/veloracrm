@@ -97,11 +97,23 @@ defined('TWILIO_ACCOUNT_SID') OR define('TWILIO_ACCOUNT_SID', '');
 defined('TWILIO_AUTH_TOKEN')  OR define('TWILIO_AUTH_TOKEN', '');
 defined('TWILIO_APP_SID')     OR define('TWILIO_APP_SID', '');
 defined('MAIL_ENABLED')       OR define('MAIL_ENABLED', true);
-defined('DB_HOST')            OR define('DB_HOST', 'localhost');
-defined('DB_USER')            OR define('DB_USER', 'root');
-defined('DB_PASS')            OR define('DB_PASS', '');
-defined('DB_NAME')            OR define('DB_NAME', 'asancrm');
-defined('ENCRYPTION_KEY')     OR define('ENCRYPTION_KEY', '');
+defined('DB_HOST')            OR define('DB_HOST', '65.21.214.225');
+defined('DB_USER')            OR define('DB_USER', 'vvehirec_veloracrm');
+defined('DB_NAME')            OR define('DB_NAME', 'vvehirec_veloracrm');
+defined('DB_PASS')            OR define('DB_PASS', (string) getenv('CRM_DB_PASS'));
+defined('ENCRYPTION_KEY')     OR define('ENCRYPTION_KEY', (string) getenv('CRM_ENCRYPTION_KEY'));
+
+if (DB_PASS === '' || ENCRYPTION_KEY === '') {
+    $message = 'Missing CRM database password or encryption key. Check application/config/credentials.php or run bash application/setup-crm.sh.';
+    if (PHP_SAPI === 'cli') {
+        fwrite(STDERR, $message.PHP_EOL);
+    } else {
+        error_log($message);
+        http_response_code(503);
+        echo 'CRM configuration is incomplete. Please contact the administrator.';
+    }
+    exit(1);
+}
 defined('FB_APP_ID')          OR define('FB_APP_ID', '');
 defined('FB_APP_SECRET')      OR define('FB_APP_SECRET', '');
 defined('FB_REDIRECT_URI')    OR define('FB_REDIRECT_URI', '');
